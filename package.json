@@ -2,14 +2,18 @@
   "name": "hw42-ts-classes",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://Sokolove-Olexii.github.io/hw42-ts-classes",
   "type": "module",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },

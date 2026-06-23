@@ -67,7 +67,11 @@ function App() {
   myHouse.openDoor(owner.getKey());
   myHouse.comeIn(owner);
 
-  return <></>;
+  return (
+    <div>
+      <h1>Homework 42 TS Classes</h1>
+    </div>
+  );
 }
 
 export default App;
